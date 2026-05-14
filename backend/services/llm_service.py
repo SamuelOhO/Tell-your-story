@@ -14,6 +14,7 @@ if settings.provider_api_key:
     client = OpenAI(
         api_key=settings.provider_api_key,
         base_url=settings.openai_base_url,
+        timeout=30.0,
     )
 
 
